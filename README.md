@@ -23,11 +23,11 @@ Hataları düzelttiğinde siten **birebir bu görüntülere** benzemeli.
 
 ![Olması gereken modal](onizleme/olmasi-gereken-modal.jpg)
 
-### Mobil menü, 390px (olması gereken)
+### Mobil, 390px (olması gereken)
 
-<img src="onizleme/olmasi-gereken-mobil-menu.jpg" alt="Mobilde açılmış hamburger menü" width="300">
+<img src="onizleme/olmasi-gereken-mobil.jpg" alt="Olması gereken mobil görünüm" width="300"> &nbsp; <img src="onizleme/olmasi-gereken-mobil-menu.jpg" alt="Mobilde açılmış hamburger menü" width="300">
 
-Hamburger butona basınca açılan mobil menü.
+Soldaki görsel: sayfanın tamamı. Sağdaki görsel: hamburger butona basınca açılan mobil menü.
 
 ### Şu anki hatalı hâli
 
