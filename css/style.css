@@ -1,0 +1,121 @@
+/* =====================================================
+   ÇAM VADİSİ - ÖZEL STİLLER
+   Bu dosya Bootstrap'in üzerine kendi marka renklerimizi
+   ve küçük düzenlemelerimizi ekler.
+   ===================================================== */
+:root {
+  --forest: #1f4d3a;
+  --forest-dark: #163829;
+  --accent: #f08a4b;
+  --accent-dark: #d9702f;
+  --cream: #f7f3ea;
+}
+
+body {
+  font-family: "Nunito", system-ui, sans-serif;
+}
+
+/* ---------- RENK YARDIMCILARI ---------- */
+.bg-forest {
+  background-color: var(--forest) !important;
+}
+
+.bg-cream {
+  background-color: var(--cream);
+}
+
+.topbar {
+  background-color: var(--forest-dark);
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* ---------- BUTONLAR ---------- */
+.btn-accent {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 700;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #fff;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar .nav-link {
+  font-weight: 600;
+}
+
+/* ---------- CAROUSEL ---------- */
+.hero-img {
+  height: 70vh;
+  min-height: 420px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 22%;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- BAŞLIKLAR ---------- */
+.section-label {
+  display: inline-block;
+  color: var(--accent);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  font-weight: 800;
+  color: var(--forest);
+}
+
+/* ---------- ÖZELLİKLER ---------- */
+.feature {
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem 1rem;
+  height: 100%;
+}
+
+.feature i {
+  font-size: 2rem;
+  color: var(--accent);
+}
+
+/* ---------- BUNGALOV KARTLARI ---------- */
+.room-card {
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform 0.25s;
+}
+
+.room-card:hover {
+  transform: translateY(-6px);
+}
+
+.room-card .price {
+  font-weight: 800;
+  color: var(--forest);
+  font-size: 1.15rem;
+}
+
+.room-card .price small {
+  font-weight: 400;
+  color: #6c757d;
+  font-size: 0.8rem;
+}
+
+/* ---------- ACCORDION ---------- */
+.accordion-button:not(.collapsed) {
+  background-color: var(--cream);
+  color: var(--forest);
+  font-weight: 700;
+}

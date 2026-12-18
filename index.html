@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Çam Vadisi | Bungalov & Kamp</title>
+
+  <!-- Kendi stillerimiz -->
+  <link href="css/style.css" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ================= ÜST BİLGİ ÇUBUĞU (sadece tablet ve üstü) ================= -->
+  <div class="topbar d-block d-md-none">
+    <div class="container d-flex justify-content-between py-2 small">
+      <span><i class="bi bi-geo-alt-fill me-1"></i> Abant, Bolu</span>
+      <span><i class="bi bi-telephone-fill me-1"></i> 0374 000 00 00</span>
+    </div>
+  </div>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-xxl navbar-dark bg-forest sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"><i class="bi bi-tree-fill me-1"></i> Çam Vadisi</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#anaMenu" aria-controls="anaMenu" aria-expanded="false" aria-label="Menüyü aç">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="anaMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#hakkimizda">Hakkımızda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bungalovlar">Bungalovlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sss">SSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-accent" data-bs-toggle="modal" data-bs-target="#rezervasyon-modal">Rezervasyon</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= CAROUSEL ================= -->
+  <header id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slayt 1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slayt 2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slayt 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item">
+        <img src="img/slide-1.svg" class="d-block w-100 hero-img" alt="Gün batımında çam ormanındaki bungalov">
+        <div class="carousel-caption">
+          <h1 class="display-4 fw-bold">Şehirden uzak, doğaya yakın</h1>
+          <p class="lead">Abant'ın çam ormanlarında 12 ahşap bungalov.</p>
+          <a href="#bungalovlar" class="btn btn-acent btn-lg">Bungalovları Gör</a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/slide-2.svg" class="d-block w-100 hero-img" alt="Göl kenarında bungalov">
+        <div class="carousel-caption">
+          <h2 class="display-4 fw-bold">Göl kenarında sabah kahvesi</h2>
+          <p class="lead">Kano, bisiklet ve yürüyüş rotaları kapınızda.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/slide-3.svg" class="d-block w-100 hero-img" alt="Yıldızlı gecede kamp ateşi">
+        <div class="carousel-caption">
+          <h2 class="display-4 fw-bold">Yıldızların altında kamp ateşi</h2>
+          <p class="lead">Her akşam ateş başında sohbet ve köz patates.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Önceki</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Sonraki</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ================= ÖZELLİKLER ================= -->
+    <section class="py-5 bg-cream">
+      <div class="container">
+        <div class="g-4 text-center">
+          <div class="col-6 col-md-3">
+            <div class="feature">
+              <i class="bi bi-fire"></i>
+              <h3 class="h6 mt-2 mb-0">Kamp Ateşi</h3>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="feature">
+              <i class="bi bi-bicycle"></i>
+              <h3 class="h6 mt-2 mb-0">Bisiklet Kiralama</h3>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="feature">
+              <i class="bi bi-cup-hot"></i>
+              <h3 class="h6 mt-2 mb-0">Köy Kahvaltısı</h3>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="feature">
+              <i class="bi bi-wifi"></i>
+              <h3 class="h6 mt-2 mb-0">Ücretsiz Wi-Fi</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HAKKIMIZDA ================= -->
+    <section id="hakkimizda" class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4 gx-lg-5">
+          <div class="col-lg-6">
+            <img src="img/hakkimizda.svg" class="rounded-4 shadow" alt="Kamp alanında akşam">
+          </div>
+          <div class="col-lg-6">
+            <span class="section-label">Hakkımızda</span>
+            <h2 class="section-title mb-6">Ormanın içinde küçük bir aile işletmesi</h2>
+            <p class="text-secondary">Çam Vadisi, 2015 yılında üç kardeşin el emeğiyle kurduğu bir kamp alanı olarak başladı. Bugün 12 ahşap bungalov, geniş çadır alanı ve ortak mutfağıyla doğayı seven herkesi ağırlıyoruz.</p>
+            <ul class="list-unstyled mt-4">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Evcil hayvan dostu bungalovlar</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Güneş enerjisiyle sıcak su</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Rehberli doğa yürüyüşleri</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BUNGALOVLAR ================= -->
+    <section id="bungalovlar" class="py-5 bg-cream">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-label">Konaklama</span>
+          <h2 class="section-title">Bungalovlarımız</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm room-card">
+              <img src="img/bungalov-orman.svg" class="card-img-top" alt="Orman bungalovu">
+              <div class="card-body">
+                <span class="badge text-bg-success mb-2">En Popüler</span>
+                <h3 class="card-title h5">Orman Bungalovu</h3>
+                <p class="card-text text-secondary">2 kişilik, şömineli, ağaçların arasında sessiz bir köşe.</p>
+                <ul class="list-inline small text-secondary">
+                  <li class="list-inline-item"><i class="bi bi-people"></i> 2 kişi</li>
+                  <li class="list-inline-item"><i class="bi bi-house-heart"></i> Şömine</li>
+                </ul>
+              </div>
+              <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center pb-3">
+                <span class="price">2.400 TL <small>/ gece</small></span>
+                <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#rezervasyonModal">Rezervasyon</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm room-card">
+              <img src="img/bungalov-gol.svg" class="card-img-top" alt="Göl bungalovu">
+              <div class="card-body">
+                <span class="badge text-bg-info mb-2">Göl Manzaralı</span>
+                <h3 class="card-title h5">Göl Bungalovu</h3>
+                <p class="card-text text-secondary">4 kişilik, verandadan göl manzarası, kano kullanımı dahil.</p>
+                <ul class="list-inline small text-secondary">
+                  <li class="list-inline-item"><i class="bi bi-people"></i> 4 kişi</li>
+                  <li class="list-inline-item"><i class="bi bi-water"></i> Kano</li>
+                </ul>
+              </div>
+              <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center pb-3">
+                <span class="price">3.600 TL <small>/ gece</small></span>
+                <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#rezervasyonModal">Rezervasyon</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-5">
+            <div class="card h-100 border-0 shadow-sm room-card">
+              <img src="img/bungalov-dag.svg" class="card-img-top" alt="Dağ bungalovu">
+              <div class="card-body">
+                <span class="badge text-bg-warning mb-2">Aileler İçin</span>
+                <h3 class="card-title h5">Dağ Bungalovu</h3>
+                <p class="card-text text-secondary">6 kişilik, iki yatak odalı, bahçede mangal alanı.</p>
+                <ul class="list-inline small text-secondary">
+                  <li class="list-inline-item"><i class="bi bi-people"></i> 6 kişi</li>
+                  <li class="list-inline-item"><i class="bi bi-fire"></i> Mangal</li>
+                </ul>
+              </div>
+              <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center pb-3">
+                <span class="price">4.800 TL <small>/ gece</small></span>
+                <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#rezervasyonModal">Rezervasyon</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SSS (ACCORDION) ================= -->
+    <section id="sss" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="text-center mb-5">
+              <span class="section-label">Merak Edilenler</span>
+              <h2 class="section-title">Sıkça Sorulan Sorular</h2>
+            </div>
+            <div class="accordion" id="sssAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#soru1" aria-expanded="true" aria-controls="soru1">
+                    Giriş ve çıkış saatleri nedir?
+                  </button>
+                </h3>
+                <div id="soru1" class="accordion-collapse collapse show">
+                  <div class="accordion-body">Giriş 14:00'ten itibaren, çıkış en geç 12:00'dir. Erken giriş için bizi arayabilirsiniz.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#soru2" aria-expanded="false" aria-controls="soru2">
+                    Evcil hayvanımı getirebilir miyim?
+                  </button>
+                </h3>
+                <div id="soru2" class="accordion-collapse collapse show">
+                  <div class="accordion-body">Evet. Bungalov başına bir evcil hayvan kabul ediyoruz, ek ücret alınmaz.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#soru3" aria-expanded="false" aria-controls="soru3">
+                    Kahvaltı fiyata dahil mi?
+                  </button>
+                </h3>
+                <div id="soru3" class="accordion-collapse collapse show">
+                  <div class="accordion-body">Köy kahvaltısı tüm bungalov fiyatlarına dahildir. Çadır alanında kahvaltı kişi başı 350 TL'dir.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= İLETİŞİM FORMU ================= -->
+    <section id="iletisim" class="py-5 bg-cream">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-label">Bize Yazın</span>
+          <h2 class="section-title">İletişim</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <form class="card border-0 shadow-sm p-4">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="iletisimAd" class="form-label">Ad Soyad</label>
+                  <input type="text" class="form-control" id="iletisimAd" name="ad" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="iletisimEposta" class="form-label">E-posta</label>
+                  <input type="email" class="form-contol" id="iletisimEposta" name="eposta" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="iletisimKonu" class="form-label">Konu</label>
+                  <select class="form-select" id="iletisimKonu" name="konu">
+                    <option>Rezervasyon</option>
+                    <option>Grup / Kurumsal</option>
+                    <option>Diğer</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="iletisimTel" class="form-label">Telefon</label>
+                  <input type="tel" class="form-control" id="iletisimTel" name="telefon">
+                </div>
+                <div class="col-12">
+                  <label for="iletisimMesaj" class="form-label">Mesajınız</label>
+                  <textarea class="form-control" id="iletisimMesaj" name="mesaj" rows="4"></textarea>
+                </div>
+                <div class="col-12 text-end">
+                  <button type="submit" class="btn btn-accent px-4">Gönder</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-forest text-white-50 py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span><i class="bi bi-tree-fill text-white me-1"></i> &copy; 2026 Çam Vadisi Bungalov & Kamp</span>
+      <div class="d-flex gap-3 fs-5">
+        <a href="#" class="text-white-50" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white-50" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        <a href="#" class="text-white-50" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= REZERVASYON MODAL ================= -->
+  <div class="modal fade" id="rezervasyonModal" tabindex="-1" aria-labelledby="rezervasyonBaslik" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="rezervasyonBaslik">Rezervasyon Talebi</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <form>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="rezBungalov" class="form-label">Bungalov</label>
+              <select class="form-select" id="rezBungalov" name="bungalov">
+                <option>Orman Bungalovu</option>
+                <option>Göl Bungalovu</option>
+                <option>Dağ Bungalovu</option>
+              </select>
+            </div>
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label for="rezGiris" class="form-label">Giriş</label>
+                <input type="date" class="form-control" id="rezGiris" name="giris" required>
+              </div>
+              <div class="col-6">
+                <label for="rezCikis" class="form-label">Çıkış</label>
+                <input type="date" class="form-control" id="rezCikis" name="cikis" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="rezKisi" class="form-label">Kişi sayısı</label>
+              <input type="number" class="form-control" id="rezKisi" name="kisi" min="1" max="6" value="2">
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="rezEvcil" name="evcil">
+              <label class="form-check-label" for="rezEvcil">Evcil hayvanımla geleceğim</label>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-light" data-bs-dismiss="modal">Vazgeç</button>
+            <button type="submit" class="btn btn-accent">Talep Gönder</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
