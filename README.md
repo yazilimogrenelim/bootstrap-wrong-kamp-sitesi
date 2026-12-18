@@ -11,17 +11,27 @@ Bu hafta sonu ödevinin iki aşaması var:
 
 ---
 
-## Önizleme
+## Önizleme — Sitenin hatasız hâli nasıl olmalı?
 
-**Şu anki (hatalı) hâli:**
+Hataları düzelttiğinde siten **birebir bu görüntülere** benzemeli.
 
-![Hatalı hâli](onizleme/hatali.jpg)
-
-**Düzeltildikten sonra olması gereken hâli:**
+### Masaüstü (olması gereken)
 
 ![Olması gereken hâli](onizleme/olmasi-gereken.jpg)
 
-Mobil menünün ve rezervasyon penceresinin olması gereken hâli de `onizleme/` klasöründe.
+### Rezervasyon penceresi — modal (olması gereken)
+
+![Olması gereken modal](onizleme/olmasi-gereken-modal.jpg)
+
+### Mobil menü, 390px (olması gereken)
+
+<img src="onizleme/olmasi-gereken-mobil-menu.jpg" alt="Mobilde açılmış hamburger menü" width="300">
+
+Hamburger butona basınca açılan mobil menü.
+
+### Şu anki hatalı hâli
+
+![Hatalı hâli](onizleme/hatali.jpg)
 
 ---
 
@@ -68,7 +78,7 @@ Bootstrap dosyaları projeye indirilmedi, **CDN** üzerinden (`cdn.jsdelivr.net`
 1. Projeyi indir:
 
    ```bash
-   git clone https://github.com/goknurgurz/bootstrap-wrong-kamp-sitesi.git
+   git clone https://github.com/yazilimogrenelim/bootstrap-wrong-kamp-sitesi.git
    ```
 
 2. Klasörü **VS Code** ile aç ve `index.html` dosyasını **Live Server** ile çalıştır.
